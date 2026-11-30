@@ -14,6 +14,7 @@ a subset of the OpenConfig ACL model to gNMI for SONiC.
 | `tests/rev1/algorithm/` | Systematic test set (Table 3) and live check |
 | `tests/rev1/mockbench/` | Isolated PEP benchmark (Section 4.4.2) and denial-of-service tests (Section 4.3.3) |
 | `tests/rev1/perf_e2e.py` | End-to-end measurement (Table 4, Fig. 6) |
+| `results/` | Measured data behind the reported numbers (see `results/README.md`) |
 
 ## Reproduce
 

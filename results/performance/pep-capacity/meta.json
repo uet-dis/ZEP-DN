@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-12T11:11:55.120642+00:00",
+  "host": "SDNC_HOST",
+  "cpu": "Intel Xeon Processor (Cascadelake)",
+  "python": "Python 3.8.10",
+  "acl_policy_commit": "392f4da",
+  "pep_cores": "0-1",
+  "mock_cores": "2-5",
+  "client_cores": "6-31",
+  "levels": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "runs": 5,
+  "warmup_s": 2,
+  "window_s": 10,
+  "workloads": {
+    "read": "R1 get-config ACL subtree",
+    "write": "W1 edit-config one ACL entry",
+    "deny": "W5 edit-config openconfig-interfaces"
+  },
+  "mock_counts_at_end": "mock gNMI counts {\"get\": 884501, \"set\": 228454, \"subscribe\": 4}"
+}

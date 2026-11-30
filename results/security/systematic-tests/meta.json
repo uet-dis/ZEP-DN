@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-30T05:59:55.259508+00:00",
+  "host": "PEP_HOST",
+  "cpu": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+  "python": "Python 3.8.10",
+  "lxml": "4.9.2",
+  "baseline": "ad6d0a1",
+  "revised": "b314ab2",
+  "iterations": "3000",
+  "cases": 47,
+  "roles": [
+    "admin",
+    "operator"
+  ],
+  "identity_cases": 8,
+  "device_model": "fake gNMI: reads allowed, writes only with admin credential (SONiC GNMI_CLIENT_CERT roles)"
+}

@@ -1,0 +1,49 @@
+{
+  "baseline": {
+    "pep_host_cpu_pct": 14.102,
+    "pep_host_cpu_m": 2820.413,
+    "pep_host_mem_used_mb": 24174.11,
+    "pep_proc_cpu_m": 5.454,
+    "pep_proc_rss_mb": 61.383,
+    "pep_proc_rss_mb_max": 61.383,
+    "router_host_cpu_pct": 7.022,
+    "router_host_cpu_m": 561.731,
+    "router_host_mem_used_mb": 5198.934,
+    "router_proc_cpu_m": 4.923,
+    "router_proc_rss_mb": 82.199,
+    "router_proc_rss_mb_max": 82.199
+  },
+  "throughput": [
+    {
+      "level": 1000,
+      "runs": 3,
+      "throughput_rps": 43.844,
+      "throughput_ci95": 1.083,
+      "lat_mean_ms": 22995.596,
+      "lat_mean_ci95": 86.124,
+      "lat_p50_ms": 23138.064,
+      "lat_p95_ms": 25617.207,
+      "lat_p99_ms": 26469.791,
+      "requests_started": 7892,
+      "ok": 7892,
+      "http_errors": 0,
+      "timeouts": 0,
+      "other_errors": 0,
+      "error_rate": 0.0,
+      "late_completions": 3000,
+      "littles_law_rps": 43.487,
+      "pep_host_cpu_m": 5344.349,
+      "pep_host_cpu_pct": 26.722,
+      "pep_host_mem_used_mb": 24169.582,
+      "pep_proc_cpu_m": 400.121,
+      "pep_proc_rss_mb": 61.476,
+      "pep_proc_rss_mb_max": 61.493,
+      "router_host_cpu_m": 508.954,
+      "router_host_cpu_pct": 6.362,
+      "router_host_mem_used_mb": 5195.253,
+      "router_proc_cpu_m": 5.766,
+      "router_proc_rss_mb": 82.199,
+      "router_proc_rss_mb_max": 82.199
+    }
+  ]
+}

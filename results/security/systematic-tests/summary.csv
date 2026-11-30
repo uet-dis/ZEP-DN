@@ -1,0 +1,9 @@
+metric,baseline,revised
+cases,94,94
+correct,45,94
+false-deny,1,0
+"false-permit (success acknowledged, not executed)",32,0
+false-permit (unauthorized write executed),16,0
+identity correct,6,8
+identity false-permit,2,0
+unauthorized requests reaching the device,33,0

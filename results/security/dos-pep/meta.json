@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-11-15T09:43:29.781146+00:00",
+  "host": "SDNC_HOST",
+  "cpu": "Intel Xeon Processor (Cascadelake)",
+  "python": "Python 3.8.10",
+  "acl_policy_commit": "75615ce",
+  "pep_cores": "0-1",
+  "mock_cores": "2-5",
+  "victim_cores": "6-7",
+  "client_cores": "8-31",
+  "pep_nofile_soft": 1024,
+  "rss_cap_mb": 2048,
+  "runs": 3,
+  "baseline_s": 10,
+  "recovery_s": 20.0,
+  "tests": {
+    "tcp-idle-1": {
+      "attacker": "atk_tcp_idle",
+      "processes": 1,
+      "kwargs": {
+        "k": 1
+      },
+      "attack_s": 20
+    },
+    "tls-nocert-8": {
+      "attacker": "atk_tls_nocert",
+      "processes": 8,
+      "kwargs": {},
+      "attack_s": 20
+    },
+    "idle-sessions-200": {
+      "attacker": "atk_idle_sessions",
+      "processes": 1,
+      "kwargs": {
+        "n": 200
+      },
+      "attack_s": 30
+    },
+    "idle-sessions-1100": {
+      "attacker": "atk_idle_sessions",
+      "processes": 1,
+      "kwargs": {
+        "n": 1100
+      },
+      "attack_s": 30
+    },
+    "flood-read-8": {
+      "attacker": "atk_flood",
+      "processes": 8,
+      "kwargs": {
+        "wl": "read"
+      },
+      "attack_s": 20
+    },
+    "flood-read-64": {
+      "attacker": "atk_flood",
+      "processes": 64,
+      "kwargs": {
+        "wl": "read"
+      },
+      "attack_s": 20
+    },
+    "flood-write-64": {
+      "attacker": "atk_flood",
+      "processes": 64,
+      "kwargs": {
+        "wl": "write"
+      },
+      "attack_s": 20
+    },
+    "flood-deny-64": {
+      "attacker": "atk_flood",
+      "processes": 64,
+      "kwargs": {
+        "wl": "deny"
+      },
+      "attack_s": 20
+    },
+    "unterminated-1": {
+      "attacker": "atk_unterminated",
+      "processes": 1,
+      "kwargs": {},
+      "attack_s": 20
+    }
+  },
+  "victim": "existing session: get-config every 20 ms, 10-s timeout; new session: connect+TLS+hello+get-config every 1 s, 10-s deadline"
+}

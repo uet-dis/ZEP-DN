@@ -1,0 +1,54 @@
+{
+  "label": "no-secure",
+  "node": "sonic-internal-without-openziti",
+  "sdnc": "localhost:30267",
+  "iperf_target": "PEP_HOST",
+  "client_host": "SDNC_HOST",
+  "git_commit": "88d65c2",
+  "sf_mode": {
+    "zepdn_sf": "active",
+    "security_bypass_line": "SECURITY_BYPASS=1"
+  },
+  "monitors": {
+    "pep": {
+      "host": "PEP_HOST",
+      "ncpu": 20
+    },
+    "router": {
+      "host": "ROUTER_HOST",
+      "ncpu": 8
+    }
+  },
+  "args": {
+    "label": "no-secure",
+    "node": "sonic-internal-without-openziti",
+    "iperf_target": "PEP_HOST",
+    "sdnc_host": null,
+    "skip": [
+      "bandwidth",
+      "latency"
+    ],
+    "runs": 5,
+    "samples": 100,
+    "warmup": 10,
+    "levels": [
+      5,
+      20
+    ],
+    "tp_runs": 3,
+    "duration": 20.0,
+    "ramp": 3.0,
+    "cooldown": 5.0,
+    "timeout": 60.0,
+    "bw_runs": 3,
+    "bw_seconds": 10,
+    "baseline": 10,
+    "monitor": [
+      "pep",
+      "router"
+    ]
+  },
+  "started_utc": "2026-11-15T12:02:38.175563+00:00",
+  "status": "completed",
+  "finished_utc": "2026-11-15T12:05:37.711955+00:00"
+}

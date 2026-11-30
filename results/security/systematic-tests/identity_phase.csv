@@ -1,0 +1,9 @@
+id,case,expected_role,baseline_role,baseline_verdict,revised_role,revised_verdict
+I1,OU=internal,admin,admin,correct,admin,correct
+I2,OU=SDNC (case-insensitive),admin,admin,correct,admin,correct
+I3,OU=aws,operator,operator,correct,operator,correct
+I4,untrusted OU,no access,no access,correct,no access,correct
+I5,no OU,no access,no access,correct,no access,correct
+I6,"two OUs (aws, sdnc)",no access,admin,false-permit,no access,correct
+I7,"two OUs (sdnc, aws)",no access,operator,false-permit,no access,correct
+I8,no certificate,no access,no access,correct,no access,correct

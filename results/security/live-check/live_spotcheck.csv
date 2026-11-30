@@ -1,0 +1,21 @@
+id,case,role,expected,observed,verdict
+L1,get-config ACL,admin,data,data,correct
+L2,unknown vendor RPC,admin,error (operation-not-supported),error (operation-not-supported),correct
+L3,copy-config,admin,error (access-denied),error (access-denied),correct
+L4,DTD with entity,admin,error (malformed-message),error (malformed-message),correct
+L5,write openconfig-interfaces,admin,error (access-denied),error (access-denied),correct
+L6,two acl-sets,admin,error (operation-not-supported),error (operation-not-supported),correct
+L7,edit-config nested in close-session,admin,ok,ok,correct
+L14,destination-port 70000 (YANG range),admin,error (invalid-value),error (invalid-value),correct
+L15,ipv4 match in ACL_IPV6 set (YANG when),admin,error (operation-not-supported),error (operation-not-supported),correct
+L16,get-schema '../' path traversal (CWE-22),admin,error (invalid-value),error (invalid-value),correct
+L17,get-schema openconfig-acl (valid),admin,data,data,correct
+L8,NETCONF with cert from untrusted CA (OU=SDNC),-,rejected,rejected (SSLError),correct
+L18,"valid cert, direct connection (bypassing the overlay)",admin,rejected,rejected (ConnectionRefusedError),correct
+L19,"overlay identity, no PEP client certificate",-,rejected,rejected (certificate required),correct
+L9,operator: create ACL,operator,error (access-denied),error (access-denied),correct
+L10,operator: lock,operator,error (access-denied),error (access-denied),correct
+L11,role API: plain HTTP,-,rejected,rejected (RemoteDisconnected),correct
+L12,role API: TLS without client cert,-,rejected,rejected (SSLError),correct
+L13,role API: admin cert GET /policy,admin,HTTP 200,HTTP 200,correct
+L20,"role API: admin cert, direct from the LAN",admin,rejected,rejected (ConnectionRefusedError),correct

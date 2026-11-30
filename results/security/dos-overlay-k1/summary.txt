@@ -1,0 +1,5 @@
+attack: +10.0s .. +30.0s
+baseline  probes 10 ok  9  median    117 ms  max    168 ms
+attack    probes 20 ok 19  median    122 ms  max    173 ms
+recovery  probes 30 ok 26  median    116 ms  max    170 ms
+longest gap without a completed handshake during the attack: 2.0 s

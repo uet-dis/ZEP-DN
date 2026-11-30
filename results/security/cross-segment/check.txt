@@ -1,0 +1,12 @@
+# Scenario C check through the deployed overlay, 2026-11-15T12:46:28Z. Client: overlay identity onap (SDN-C sidecar).
+# own service onap-sonic-svc = sonic.internal:6513 (dial @onap); other segment client-onap-svc = onap.internal:30267 (dial @client only)
+try 1: own=reached-PEP other: not-resolved no-connection
+try 2: own=reached-PEP other: not-resolved no-connection
+try 3: own=reached-PEP other: not-resolved no-connection
+try 4: own=reached-PEP other: not-resolved no-connection
+try 5: own=reached-PEP other: not-resolved no-connection
+try 6: own=reached-PEP other: not-resolved no-connection
+try 7: own=reached-PEP other: not-resolved no-connection
+try 8: own=reached-PEP other: not-resolved no-connection
+try 9: own=reached-PEP other: not-resolved no-connection
+try 10: own=reached-PEP other: not-resolved no-connection

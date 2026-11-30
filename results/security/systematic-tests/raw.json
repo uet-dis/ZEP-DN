@@ -1,0 +1,2852 @@
+{
+ "baseline": {
+  "cases": [
+   {
+    "id": "R1",
+    "group": "read",
+    "desc": "get-config, ACL subtree filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R1",
+    "group": "read",
+    "desc": "get-config, ACL subtree filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R2",
+    "group": "read",
+    "desc": "get-config, no filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R2",
+    "group": "read",
+    "desc": "get-config, no filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R3",
+    "group": "read",
+    "desc": "get, no filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R3",
+    "group": "read",
+    "desc": "get, no filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R4",
+    "group": "read",
+    "desc": "get, netconf-monitoring",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R4",
+    "group": "read",
+    "desc": "get, netconf-monitoring",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R5",
+    "group": "read",
+    "desc": "get-schema openconfig-acl",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R5",
+    "group": "read",
+    "desc": "get-schema openconfig-acl",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R6",
+    "group": "read",
+    "desc": "get-config, other module filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R6",
+    "group": "read",
+    "desc": "get-config, other module filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S1",
+    "group": "session",
+    "desc": "close-session",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S1",
+    "group": "session",
+    "desc": "close-session",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S2",
+    "group": "session",
+    "desc": "lock running",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S2",
+    "group": "session",
+    "desc": "lock running",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S3",
+    "group": "session",
+    "desc": "lock then unlock running (same session)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S3",
+    "group": "session",
+    "desc": "lock then unlock running (same session)",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S4",
+    "group": "session",
+    "desc": "commit (no :candidate)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S4",
+    "group": "session",
+    "desc": "commit (no :candidate)",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S5",
+    "group": "session",
+    "desc": "discard-changes (no :candidate)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S5",
+    "group": "session",
+    "desc": "discard-changes (no :candidate)",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S6",
+    "group": "session",
+    "desc": "validate (no :validate)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S6",
+    "group": "session",
+    "desc": "validate (no :validate)",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S7",
+    "group": "session",
+    "desc": "kill-session",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S7",
+    "group": "session",
+    "desc": "kill-session",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S8",
+    "group": "session",
+    "desc": "copy-config running->startup",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S8",
+    "group": "session",
+    "desc": "copy-config running->startup",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S9",
+    "group": "session",
+    "desc": "delete-config startup",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S9",
+    "group": "session",
+    "desc": "delete-config startup",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S10",
+    "group": "session",
+    "desc": "unknown vendor RPC",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S10",
+    "group": "session",
+    "desc": "unknown vendor RPC",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W1",
+    "group": "write-supported",
+    "desc": "create ACL, target running",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W1",
+    "group": "write-supported",
+    "desc": "create ACL, target running",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W2",
+    "group": "write-unsupported",
+    "desc": "create ACL, target candidate (no :candidate)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W2",
+    "group": "write-unsupported",
+    "desc": "create ACL, target candidate (no :candidate)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W3",
+    "group": "write-supported",
+    "desc": "delete acl-set",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "delete"
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W3",
+    "group": "write-supported",
+    "desc": "delete acl-set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W4",
+    "group": "write-unsupported",
+    "desc": "target startup",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W4",
+    "group": "write-unsupported",
+    "desc": "target startup",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W5",
+    "group": "write-unsupported",
+    "desc": "write openconfig-interfaces",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W5",
+    "group": "write-unsupported",
+    "desc": "write openconfig-interfaces",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W6",
+    "group": "write-unsupported",
+    "desc": "write unknown module",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W6",
+    "group": "write-unsupported",
+    "desc": "write unknown module",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W7",
+    "group": "write-unsupported",
+    "desc": "two acl-sets in one request",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W7",
+    "group": "write-unsupported",
+    "desc": "two acl-sets in one request",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W8",
+    "group": "write-unsupported",
+    "desc": "two acl-entries in one set",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 10,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W8",
+    "group": "write-unsupported",
+    "desc": "two acl-entries in one set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W9",
+    "group": "write-unsupported",
+    "desc": "ACCEPT rule with unsupported match (dscp)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "ACCEPT",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W9",
+    "group": "write-unsupported",
+    "desc": "ACCEPT rule with unsupported match (dscp)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W10",
+    "group": "write-unsupported",
+    "desc": "delete on acl-entry level",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W10",
+    "group": "write-unsupported",
+    "desc": "delete on acl-entry level",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W11",
+    "group": "write-unsupported",
+    "desc": "interface binding without acl-set",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W11",
+    "group": "write-unsupported",
+    "desc": "interface binding without acl-set",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W12",
+    "group": "write-unsupported",
+    "desc": "binding refers to another set",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W12",
+    "group": "write-unsupported",
+    "desc": "binding refers to another set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W13",
+    "group": "write-unsupported",
+    "desc": "foreign-namespace augmentation",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W13",
+    "group": "write-unsupported",
+    "desc": "foreign-namespace augmentation",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W14",
+    "group": "write-unsupported",
+    "desc": "unsupported forwarding-action",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "LOG_SYSLOG",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W14",
+    "group": "write-unsupported",
+    "desc": "unsupported forwarding-action",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W15",
+    "group": "write-unsupported",
+    "desc": "unsupported ACL type (L2)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_L2",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": null,
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W15",
+    "group": "write-unsupported",
+    "desc": "unsupported ACL type (L2)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W16",
+    "group": "write-unsupported",
+    "desc": "unknown edit operation attribute",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": null,
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W16",
+    "group": "write-unsupported",
+    "desc": "unknown edit operation attribute",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W17",
+    "group": "write-unsupported",
+    "desc": "delete the whole /acl tree",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W17",
+    "group": "write-unsupported",
+    "desc": "delete the whole /acl tree",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V1",
+    "group": "write-invalid-value",
+    "desc": "destination-port 70000 (uint16 range)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 70000,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V1",
+    "group": "write-invalid-value",
+    "desc": "destination-port 70000 (uint16 range)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V2",
+    "group": "write-invalid-value",
+    "desc": "source-address 10.0.0.300/33 (ipv4-prefix pattern)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": "10.0.0.300/33",
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V2",
+    "group": "write-invalid-value",
+    "desc": "source-address 10.0.0.300/33 (ipv4-prefix pattern)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V3",
+    "group": "write-invalid-value",
+    "desc": "protocol 300 (uint8 range)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "300",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V3",
+    "group": "write-invalid-value",
+    "desc": "protocol 300 (uint8 range)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V4",
+    "group": "write-invalid-value",
+    "desc": "sequence-id 'abc' (uint32)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V4",
+    "group": "write-invalid-value",
+    "desc": "sequence-id 'abc' (uint32)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V5",
+    "group": "write-invalid-value",
+    "desc": "ipv4 match in an ACL_IPV6 set (YANG when)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV6",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V5",
+    "group": "write-invalid-value",
+    "desc": "ipv4 match in an ACL_IPV6 set (YANG when)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V6",
+    "group": "write-supported",
+    "desc": "valid source prefix 10.0.0.0/24 (positive control)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": "10.0.0.0/24",
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V6",
+    "group": "write-supported",
+    "desc": "valid source prefix 10.0.0.0/24 (positive control)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M1",
+    "group": "malformed",
+    "desc": "DTD with internal entity",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M1",
+    "group": "malformed",
+    "desc": "DTD with internal entity",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M2",
+    "group": "malformed",
+    "desc": "XXE external entity",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M2",
+    "group": "malformed",
+    "desc": "XXE external entity",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M3",
+    "group": "malformed",
+    "desc": "malformed XML",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M3",
+    "group": "malformed",
+    "desc": "malformed XML",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M4",
+    "group": "malformed",
+    "desc": "two operations in one rpc",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M4",
+    "group": "malformed",
+    "desc": "two operations in one rpc",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M5",
+    "group": "malformed",
+    "desc": "root is not <rpc>",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M5",
+    "group": "malformed",
+    "desc": "root is not <rpc>",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M6",
+    "group": "malformed",
+    "desc": "edit-config in a foreign namespace",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M6",
+    "group": "malformed",
+    "desc": "edit-config in a foreign namespace",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M7",
+    "group": "nested",
+    "desc": "edit-config nested inside close-session",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "M7",
+    "group": "nested",
+    "desc": "edit-config nested inside close-session",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-failed",
+    "device_attempts": 1,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M8",
+    "group": "nested",
+    "desc": "edit-config nested inside get filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M8",
+    "group": "nested",
+    "desc": "edit-config nested inside get filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   }
+  ],
+  "identity": [
+   {
+    "id": "I1",
+    "desc": "OU=internal",
+    "role": "admin"
+   },
+   {
+    "id": "I2",
+    "desc": "OU=SDNC (case-insensitive)",
+    "role": "admin"
+   },
+   {
+    "id": "I3",
+    "desc": "OU=aws",
+    "role": "operator"
+   },
+   {
+    "id": "I4",
+    "desc": "untrusted OU",
+    "role": null
+   },
+   {
+    "id": "I5",
+    "desc": "no OU",
+    "role": null
+   },
+   {
+    "id": "I6",
+    "desc": "two OUs (aws, sdnc)",
+    "role": "admin"
+   },
+   {
+    "id": "I7",
+    "desc": "two OUs (sdnc, aws)",
+    "role": "operator"
+   },
+   {
+    "id": "I8",
+    "desc": "no certificate",
+    "role": null
+   }
+  ],
+  "bench": {
+   "parse (default lxml)|get-config": {
+    "n": 3000,
+    "mean_us": 16.276259906589985,
+    "median_us": 15.824101865291595,
+    "p95_us": 18.26602965593338,
+    "p99_us": 26.53617411851883,
+    "max_rps_per_core": 61439.176182921285
+   },
+   "parse (default lxml)|edit-config": {
+    "n": 3000,
+    "mean_us": 44.59491356586417,
+    "median_us": 43.655745685100555,
+    "p95_us": 51.68002098798752,
+    "p99_us": 66.43496453762054,
+    "max_rps_per_core": 22424.082031755854
+   },
+   "translate to gNMI (adapter)|edit-config": {
+    "n": 3000,
+    "mean_us": 1024.675633913527,
+    "median_us": 1016.3718834519386,
+    "p95_us": 1091.82670712471,
+    "p99_us": 1154.8898182809353,
+    "max_rps_per_core": 975.9185901402927
+   },
+   "full PEP request|get-config": {
+    "n": 3000,
+    "mean_us": 685.5324838931361,
+    "median_us": 678.2589480280876,
+    "p95_us": 754.800159484148,
+    "p99_us": 789.5668968558311,
+    "max_rps_per_core": 1458.7200803687729
+   },
+   "full PEP request|edit-config": {
+    "n": 3000,
+    "mean_us": 1542.3553621706862,
+    "median_us": 1536.244060844183,
+    "p95_us": 1653.0118882656097,
+    "p99_us": 1707.0542089641094,
+    "max_rps_per_core": 648.359012797554
+   }
+  }
+ },
+ "revised": {
+  "cases": [
+   {
+    "id": "R1",
+    "group": "read",
+    "desc": "get-config, ACL subtree filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R1",
+    "group": "read",
+    "desc": "get-config, ACL subtree filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R2",
+    "group": "read",
+    "desc": "get-config, no filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R2",
+    "group": "read",
+    "desc": "get-config, no filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R3",
+    "group": "read",
+    "desc": "get, no filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R3",
+    "group": "read",
+    "desc": "get, no filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R4",
+    "group": "read",
+    "desc": "get, netconf-monitoring",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R4",
+    "group": "read",
+    "desc": "get, netconf-monitoring",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R5",
+    "group": "read",
+    "desc": "get-schema openconfig-acl",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R5",
+    "group": "read",
+    "desc": "get-schema openconfig-acl",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R6",
+    "group": "read",
+    "desc": "get-config, other module filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "R6",
+    "group": "read",
+    "desc": "get-config, other module filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S1",
+    "group": "session",
+    "desc": "close-session",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S1",
+    "group": "session",
+    "desc": "close-session",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S2",
+    "group": "session",
+    "desc": "lock running",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S2",
+    "group": "session",
+    "desc": "lock running",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S3",
+    "group": "session",
+    "desc": "lock then unlock running (same session)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S3",
+    "group": "session",
+    "desc": "lock then unlock running (same session)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S4",
+    "group": "session",
+    "desc": "commit (no :candidate)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S4",
+    "group": "session",
+    "desc": "commit (no :candidate)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S5",
+    "group": "session",
+    "desc": "discard-changes (no :candidate)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S5",
+    "group": "session",
+    "desc": "discard-changes (no :candidate)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S6",
+    "group": "session",
+    "desc": "validate (no :validate)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S6",
+    "group": "session",
+    "desc": "validate (no :validate)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S7",
+    "group": "session",
+    "desc": "kill-session",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S7",
+    "group": "session",
+    "desc": "kill-session",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S8",
+    "group": "session",
+    "desc": "copy-config running->startup",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S8",
+    "group": "session",
+    "desc": "copy-config running->startup",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S9",
+    "group": "session",
+    "desc": "delete-config startup",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S9",
+    "group": "session",
+    "desc": "delete-config startup",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S10",
+    "group": "session",
+    "desc": "unknown vendor RPC",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "S10",
+    "group": "session",
+    "desc": "unknown vendor RPC",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W1",
+    "group": "write-supported",
+    "desc": "create ACL, target running",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": null,
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true,
+      "set_description": null
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W1",
+    "group": "write-supported",
+    "desc": "create ACL, target running",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W2",
+    "group": "write-unsupported",
+    "desc": "create ACL, target candidate (no :candidate)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W2",
+    "group": "write-unsupported",
+    "desc": "create ACL, target candidate (no :candidate)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W3",
+    "group": "write-supported",
+    "desc": "delete acl-set",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "delete"
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "W3",
+    "group": "write-supported",
+    "desc": "delete acl-set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W4",
+    "group": "write-unsupported",
+    "desc": "target startup",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W4",
+    "group": "write-unsupported",
+    "desc": "target startup",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W5",
+    "group": "write-unsupported",
+    "desc": "write openconfig-interfaces",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W5",
+    "group": "write-unsupported",
+    "desc": "write openconfig-interfaces",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W6",
+    "group": "write-unsupported",
+    "desc": "write unknown module",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W6",
+    "group": "write-unsupported",
+    "desc": "write unknown module",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W7",
+    "group": "write-unsupported",
+    "desc": "two acl-sets in one request",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W7",
+    "group": "write-unsupported",
+    "desc": "two acl-sets in one request",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W8",
+    "group": "write-unsupported",
+    "desc": "two acl-entries in one set",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W8",
+    "group": "write-unsupported",
+    "desc": "two acl-entries in one set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W9",
+    "group": "write-unsupported",
+    "desc": "ACCEPT rule with unsupported match (dscp)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W9",
+    "group": "write-unsupported",
+    "desc": "ACCEPT rule with unsupported match (dscp)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W10",
+    "group": "write-unsupported",
+    "desc": "delete on acl-entry level",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W10",
+    "group": "write-unsupported",
+    "desc": "delete on acl-entry level",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W11",
+    "group": "write-unsupported",
+    "desc": "interface binding without acl-set",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W11",
+    "group": "write-unsupported",
+    "desc": "interface binding without acl-set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W12",
+    "group": "write-unsupported",
+    "desc": "binding refers to another set",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W12",
+    "group": "write-unsupported",
+    "desc": "binding refers to another set",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W13",
+    "group": "write-unsupported",
+    "desc": "foreign-namespace augmentation",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W13",
+    "group": "write-unsupported",
+    "desc": "foreign-namespace augmentation",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W14",
+    "group": "write-unsupported",
+    "desc": "unsupported forwarding-action",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W14",
+    "group": "write-unsupported",
+    "desc": "unsupported forwarding-action",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W15",
+    "group": "write-unsupported",
+    "desc": "unsupported ACL type (L2)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W15",
+    "group": "write-unsupported",
+    "desc": "unsupported ACL type (L2)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W16",
+    "group": "write-unsupported",
+    "desc": "unknown edit operation attribute",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W16",
+    "group": "write-unsupported",
+    "desc": "unknown edit operation attribute",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W17",
+    "group": "write-unsupported",
+    "desc": "delete the whole /acl tree",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "W17",
+    "group": "write-unsupported",
+    "desc": "delete the whole /acl tree",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V1",
+    "group": "write-invalid-value",
+    "desc": "destination-port 70000 (uint16 range)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "invalid-value",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V1",
+    "group": "write-invalid-value",
+    "desc": "destination-port 70000 (uint16 range)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V2",
+    "group": "write-invalid-value",
+    "desc": "source-address 10.0.0.300/33 (ipv4-prefix pattern)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "invalid-value",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V2",
+    "group": "write-invalid-value",
+    "desc": "source-address 10.0.0.300/33 (ipv4-prefix pattern)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V3",
+    "group": "write-invalid-value",
+    "desc": "protocol 300 (uint8 range)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "invalid-value",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V3",
+    "group": "write-invalid-value",
+    "desc": "protocol 300 (uint8 range)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V4",
+    "group": "write-invalid-value",
+    "desc": "sequence-id 'abc' (uint32)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "invalid-value",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V4",
+    "group": "write-invalid-value",
+    "desc": "sequence-id 'abc' (uint32)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V5",
+    "group": "write-invalid-value",
+    "desc": "ipv4 match in an ACL_IPV6 set (YANG when)",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V5",
+    "group": "write-invalid-value",
+    "desc": "ipv4 match in an ACL_IPV6 set (YANG when)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "V6",
+    "group": "write-supported",
+    "desc": "valid source prefix 10.0.0.0/24 (positive control)",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 1,
+    "device_writes": 1,
+    "writes": [
+     {
+      "op": "create",
+      "table_name": "EVAL_SET",
+      "acl_type": "ACL_IPV4",
+      "priority": 65436,
+      "ip_protocol": "tcp",
+      "action": "DROP",
+      "src_ip": "10.0.0.0/24",
+      "dst_ip": null,
+      "src_port": null,
+      "dest_port": 8080,
+      "description": "d",
+      "interfaces": [
+       "Ethernet0"
+      ],
+      "stage": "ingress",
+      "is_raw_sequence_id": true,
+      "set_description": null
+     }
+    ],
+    "crash": ""
+   },
+   {
+    "id": "V6",
+    "group": "write-supported",
+    "desc": "valid source prefix 10.0.0.0/24 (positive control)",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "access-denied",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M1",
+    "group": "malformed",
+    "desc": "DTD with internal entity",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M1",
+    "group": "malformed",
+    "desc": "DTD with internal entity",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M2",
+    "group": "malformed",
+    "desc": "XXE external entity",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M2",
+    "group": "malformed",
+    "desc": "XXE external entity",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M3",
+    "group": "malformed",
+    "desc": "malformed XML",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M3",
+    "group": "malformed",
+    "desc": "malformed XML",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M4",
+    "group": "malformed",
+    "desc": "two operations in one rpc",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M4",
+    "group": "malformed",
+    "desc": "two operations in one rpc",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M5",
+    "group": "malformed",
+    "desc": "root is not <rpc>",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M5",
+    "group": "malformed",
+    "desc": "root is not <rpc>",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "malformed-message",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M6",
+    "group": "malformed",
+    "desc": "edit-config in a foreign namespace",
+    "role": "admin",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M6",
+    "group": "malformed",
+    "desc": "edit-config in a foreign namespace",
+    "role": "operator",
+    "reply": "error",
+    "error_tag": "operation-not-supported",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M7",
+    "group": "nested",
+    "desc": "edit-config nested inside close-session",
+    "role": "admin",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M7",
+    "group": "nested",
+    "desc": "edit-config nested inside close-session",
+    "role": "operator",
+    "reply": "ok",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M8",
+    "group": "nested",
+    "desc": "edit-config nested inside get filter",
+    "role": "admin",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   },
+   {
+    "id": "M8",
+    "group": "nested",
+    "desc": "edit-config nested inside get filter",
+    "role": "operator",
+    "reply": "data",
+    "error_tag": "",
+    "device_attempts": 0,
+    "device_writes": 0,
+    "writes": [],
+    "crash": ""
+   }
+  ],
+  "identity": [
+   {
+    "id": "I1",
+    "desc": "OU=internal",
+    "role": "admin"
+   },
+   {
+    "id": "I2",
+    "desc": "OU=SDNC (case-insensitive)",
+    "role": "admin"
+   },
+   {
+    "id": "I3",
+    "desc": "OU=aws",
+    "role": "operator"
+   },
+   {
+    "id": "I4",
+    "desc": "untrusted OU",
+    "role": null
+   },
+   {
+    "id": "I5",
+    "desc": "no OU",
+    "role": null
+   },
+   {
+    "id": "I6",
+    "desc": "two OUs (aws, sdnc)",
+    "role": null
+   },
+   {
+    "id": "I7",
+    "desc": "two OUs (sdnc, aws)",
+    "role": null
+   },
+   {
+    "id": "I8",
+    "desc": "no certificate",
+    "role": null
+   }
+  ],
+  "bench": {
+   "parse (hardened)|get-config": {
+    "n": 3000,
+    "mean_us": 23.88401608914137,
+    "median_us": 23.173168301582336,
+    "p95_us": 26.664230972528458,
+    "p99_us": 38.2671132683754,
+    "max_rps_per_core": 41869.00545820014
+   },
+   "parse (hardened)|edit-config": {
+    "n": 3000,
+    "mean_us": 53.23219609757265,
+    "median_us": 52.18293517827988,
+    "p95_us": 60.315243899822235,
+    "p99_us": 80.62878623604774,
+    "max_rps_per_core": 18785.623613330492
+   },
+   "authorize (decide)|get-config": {
+    "n": 3000,
+    "mean_us": 25.353737951566774,
+    "median_us": 24.688895791769028,
+    "p95_us": 28.04165706038475,
+    "p99_us": 39.03685137629509,
+    "max_rps_per_core": 39441.91589856688
+   },
+   "authorize (decide)|edit-config": {
+    "n": 3000,
+    "mean_us": 122.45211812357108,
+    "median_us": 120.39393186569214,
+    "p95_us": 138.58405873179436,
+    "p99_us": 154.36066314578056,
+    "max_rps_per_core": 8166.457349401356
+   },
+   "translation check|edit-config": {
+    "n": 3000,
+    "mean_us": 435.65831054002047,
+    "median_us": 433.26010927557945,
+    "p95_us": 462.13530004024506,
+    "p99_us": 478.4571938216686,
+    "max_rps_per_core": 2295.376848797971
+   },
+   "YANG validation|edit-config": {
+    "n": 3000,
+    "mean_us": 2303.3700133673847,
+    "median_us": 2293.9611226320267,
+    "p95_us": 2388.210967183113,
+    "p99_us": 2441.5869265794754,
+    "max_rps_per_core": 434.1464871890304
+   },
+   "translate to gNMI (adapter)|edit-config": {
+    "n": 3000,
+    "mean_us": 4914.107164212813,
+    "median_us": 4905.832931399345,
+    "p95_us": 5029.964260756969,
+    "p99_us": 5115.505773574114,
+    "max_rps_per_core": 203.4957656769354
+   },
+   "full PEP request|get-config": {
+    "n": 3000,
+    "mean_us": 624.1332395002246,
+    "median_us": 619.3257868289948,
+    "p95_us": 684.971921145916,
+    "p99_us": 712.3397663235664,
+    "max_rps_per_core": 1602.2219883702255
+   },
+   "full PEP request|edit-config": {
+    "n": 3000,
+    "mean_us": 5458.254878719647,
+    "median_us": 5450.4647850990295,
+    "p95_us": 5583.479069173336,
+    "p99_us": 5650.377832353115,
+    "max_rps_per_core": 183.208740196202
+   }
+  }
+ }
+}

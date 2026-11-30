@@ -1,0 +1,4 @@
+run,sent_mbps,received_mbps,retransmits,pep_host_cpu_pct,pep_host_cpu_m,pep_host_mem_used_mb,pep_proc_cpu_m,pep_proc_rss_mb,pep_proc_rss_mb_max,router_host_cpu_pct,router_host_cpu_m,router_host_mem_used_mb,router_proc_cpu_m,router_proc_rss_mb,router_proc_rss_mb_max
+1,339.192,325.349,0,19.346,3869.122,24156.408,8.586,61.457,61.457,19.443,1555.416,5205.27,1038.267,100.326,106.109
+2,341.789,328.096,1,20.377,4075.34,24156.535,7.356,61.457,61.457,17.49,1399.24,5217.131,927.615,105.093,112.074
+3,337.15,322.46,0,17.639,3527.722,24158.09,7.356,61.457,61.457,18.41,1472.788,5212.655,969.623,104.972,109.273

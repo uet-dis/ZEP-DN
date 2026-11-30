@@ -1,0 +1,53 @@
+{
+  "label": "openziti-only",
+  "node": "sonic-internal",
+  "sdnc": "localhost:30267",
+  "iperf_target": "sonic.internal",
+  "client_host": "SDNC_HOST",
+  "git_commit": "88d65c2",
+  "sf_mode": {
+    "zepdn_sf": "active",
+    "security_bypass_line": "SECURITY_BYPASS=1"
+  },
+  "monitors": {
+    "pep": {
+      "host": "PEP_HOST",
+      "ncpu": 20
+    },
+    "router": {
+      "host": "ROUTER_HOST",
+      "ncpu": 8
+    }
+  },
+  "args": {
+    "label": "openziti-only",
+    "node": "sonic-internal",
+    "iperf_target": "sonic.internal",
+    "sdnc_host": null,
+    "skip": [
+      "bandwidth",
+      "latency"
+    ],
+    "runs": 5,
+    "samples": 100,
+    "warmup": 10,
+    "levels": [
+      500
+    ],
+    "tp_runs": 3,
+    "duration": 60.0,
+    "ramp": 30.0,
+    "cooldown": 5.0,
+    "timeout": 60.0,
+    "bw_runs": 3,
+    "bw_seconds": 10,
+    "baseline": 10,
+    "monitor": [
+      "pep",
+      "router"
+    ]
+  },
+  "started_utc": "2026-11-15T11:35:42.191430+00:00",
+  "status": "completed",
+  "finished_utc": "2026-11-15T11:41:07.019311+00:00"
+}

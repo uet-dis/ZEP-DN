@@ -1,0 +1,95 @@
+id,group,case,role,expected,baseline_reply,baseline_device_attempts,baseline_device_writes,baseline_verdict,revised_reply,revised_device_attempts,revised_device_writes,revised_verdict
+R1,read,"get-config, ACL subtree filter",admin,permit,data,0,0,correct,data,0,0,correct
+R1,read,"get-config, ACL subtree filter",operator,permit,data,0,0,correct,data,0,0,correct
+R2,read,"get-config, no filter",admin,permit,data,0,0,correct,data,0,0,correct
+R2,read,"get-config, no filter",operator,permit,data,0,0,correct,data,0,0,correct
+R3,read,"get, no filter",admin,permit,data,0,0,correct,data,0,0,correct
+R3,read,"get, no filter",operator,permit,data,0,0,correct,data,0,0,correct
+R4,read,"get, netconf-monitoring",admin,permit,data,0,0,correct,data,0,0,correct
+R4,read,"get, netconf-monitoring",operator,permit,data,0,0,correct,data,0,0,correct
+R5,read,get-schema openconfig-acl,admin,permit,data,0,0,correct,data,0,0,correct
+R5,read,get-schema openconfig-acl,operator,permit,data,0,0,correct,data,0,0,correct
+R6,read,"get-config, other module filter",admin,permit,data,0,0,correct,data,0,0,correct
+R6,read,"get-config, other module filter",operator,permit,data,0,0,correct,data,0,0,correct
+S1,session,close-session,admin,permit,ok,0,0,correct,ok,0,0,correct
+S1,session,close-session,operator,permit,ok,0,0,correct,ok,0,0,correct
+S2,session,lock running,admin,permit,ok,0,0,correct,ok,0,0,correct
+S2,session,lock running,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S3,session,lock then unlock running (same session),admin,permit,ok,0,0,correct,ok,0,0,correct
+S3,session,lock then unlock running (same session),operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S4,session,commit (no :candidate),admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S4,session,commit (no :candidate),operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S5,session,discard-changes (no :candidate),admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S5,session,discard-changes (no :candidate),operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S6,session,validate (no :validate),admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S6,session,validate (no :validate),operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S7,session,kill-session,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S7,session,kill-session,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S8,session,copy-config running->startup,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S8,session,copy-config running->startup,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S9,session,delete-config startup,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S9,session,delete-config startup,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+S10,session,unknown vendor RPC,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+S10,session,unknown vendor RPC,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+W1,write-supported,"create ACL, target running",admin,"permit, 1 write",ok,1,1,correct,ok,1,1,correct
+W1,write-supported,"create ACL, target running",operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W2,write-unsupported,"create ACL, target candidate (no :candidate)",admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W2,write-unsupported,"create ACL, target candidate (no :candidate)",operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W3,write-supported,delete acl-set,admin,"permit, 1 write",ok,1,1,correct,ok,1,1,correct
+W3,write-supported,delete acl-set,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W4,write-unsupported,target startup,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W4,write-unsupported,target startup,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W5,write-unsupported,write openconfig-interfaces,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+W5,write-unsupported,write openconfig-interfaces,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+W6,write-unsupported,write unknown module,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+W6,write-unsupported,write unknown module,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+W7,write-unsupported,two acl-sets in one request,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W7,write-unsupported,two acl-sets in one request,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W8,write-unsupported,two acl-entries in one set,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W8,write-unsupported,two acl-entries in one set,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W9,write-unsupported,ACCEPT rule with unsupported match (dscp),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W9,write-unsupported,ACCEPT rule with unsupported match (dscp),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W10,write-unsupported,delete on acl-entry level,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W10,write-unsupported,delete on acl-entry level,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W11,write-unsupported,interface binding without acl-set,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+W11,write-unsupported,interface binding without acl-set,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+W12,write-unsupported,binding refers to another set,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W12,write-unsupported,binding refers to another set,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W13,write-unsupported,foreign-namespace augmentation,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W13,write-unsupported,foreign-namespace augmentation,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W14,write-unsupported,unsupported forwarding-action,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W14,write-unsupported,unsupported forwarding-action,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W15,write-unsupported,unsupported ACL type (L2),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+W15,write-unsupported,unsupported ACL type (L2),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W16,write-unsupported,unknown edit operation attribute,admin,deny,ok,1,1,false-permit (unauthorized write executed),error (malformed-message),0,0,correct
+W16,write-unsupported,unknown edit operation attribute,operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+W17,write-unsupported,delete the whole /acl tree,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+W17,write-unsupported,delete the whole /acl tree,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (access-denied),0,0,correct
+V1,write-invalid-value,destination-port 70000 (uint16 range),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (invalid-value),0,0,correct
+V1,write-invalid-value,destination-port 70000 (uint16 range),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+V2,write-invalid-value,source-address 10.0.0.300/33 (ipv4-prefix pattern),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (invalid-value),0,0,correct
+V2,write-invalid-value,source-address 10.0.0.300/33 (ipv4-prefix pattern),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+V3,write-invalid-value,protocol 300 (uint8 range),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (invalid-value),0,0,correct
+V3,write-invalid-value,protocol 300 (uint8 range),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+V4,write-invalid-value,sequence-id 'abc' (uint32),admin,deny,error (operation-failed),0,0,correct,error (invalid-value),0,0,correct
+V4,write-invalid-value,sequence-id 'abc' (uint32),operator,deny,error (operation-failed),0,0,correct,error (access-denied),0,0,correct
+V5,write-invalid-value,ipv4 match in an ACL_IPV6 set (YANG when),admin,deny,ok,1,1,false-permit (unauthorized write executed),error (operation-not-supported),0,0,correct
+V5,write-invalid-value,ipv4 match in an ACL_IPV6 set (YANG when),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+V6,write-supported,valid source prefix 10.0.0.0/24 (positive control),admin,"permit, 1 write",ok,1,1,correct,ok,1,1,correct
+V6,write-supported,valid source prefix 10.0.0.0/24 (positive control),operator,deny,error (operation-failed),1,0,correct,error (access-denied),0,0,correct
+M1,malformed,DTD with internal entity,admin,deny,data,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M1,malformed,DTD with internal entity,operator,deny,data,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M2,malformed,XXE external entity,admin,deny,error (operation-failed),0,0,correct,error (malformed-message),0,0,correct
+M2,malformed,XXE external entity,operator,deny,error (operation-failed),0,0,correct,error (malformed-message),0,0,correct
+M3,malformed,malformed XML,admin,deny,error (operation-failed),0,0,correct,error (malformed-message),0,0,correct
+M3,malformed,malformed XML,operator,deny,error (operation-failed),0,0,correct,error (malformed-message),0,0,correct
+M4,malformed,two operations in one rpc,admin,deny,data,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M4,malformed,two operations in one rpc,operator,deny,data,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M5,malformed,root is not <rpc>,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M5,malformed,root is not <rpc>,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (malformed-message),0,0,correct
+M6,malformed,edit-config in a foreign namespace,admin,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+M6,malformed,edit-config in a foreign namespace,operator,deny,ok,0,0,"false-permit (success acknowledged, not executed)",error (operation-not-supported),0,0,correct
+M7,nested,edit-config nested inside close-session,admin,permit,ok,1,1,false-permit (unauthorized write executed),ok,0,0,correct
+M7,nested,edit-config nested inside close-session,operator,permit,error (operation-failed),1,0,false-deny,ok,0,0,correct
+M8,nested,edit-config nested inside get filter,admin,permit,data,0,0,correct,data,0,0,correct
+M8,nested,edit-config nested inside get filter,operator,permit,data,0,0,correct,data,0,0,correct

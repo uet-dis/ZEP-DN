@@ -1,0 +1,15 @@
+version,stage,rpc,n,mean_us,median_us,p95_us,p99_us,max_rps_per_core
+baseline,parse (default lxml),get-config,3000,16.28,15.82,18.27,26.54,61439.18
+baseline,parse (default lxml),edit-config,3000,44.59,43.66,51.68,66.43,22424.08
+baseline,translate to gNMI (adapter),edit-config,3000,1024.68,1016.37,1091.83,1154.89,975.92
+baseline,full PEP request,get-config,3000,685.53,678.26,754.8,789.57,1458.72
+baseline,full PEP request,edit-config,3000,1542.36,1536.24,1653.01,1707.05,648.36
+revised,parse (hardened),get-config,3000,23.88,23.17,26.66,38.27,41869.01
+revised,parse (hardened),edit-config,3000,53.23,52.18,60.32,80.63,18785.62
+revised,authorize (decide),get-config,3000,25.35,24.69,28.04,39.04,39441.92
+revised,authorize (decide),edit-config,3000,122.45,120.39,138.58,154.36,8166.46
+revised,translation check,edit-config,3000,435.66,433.26,462.14,478.46,2295.38
+revised,YANG validation,edit-config,3000,2303.37,2293.96,2388.21,2441.59,434.15
+revised,translate to gNMI (adapter),edit-config,3000,4914.11,4905.83,5029.96,5115.51,203.5
+revised,full PEP request,get-config,3000,624.13,619.33,684.97,712.34,1602.22
+revised,full PEP request,edit-config,3000,5458.25,5450.46,5583.48,5650.38,183.21

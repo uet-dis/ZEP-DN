@@ -1,0 +1,3 @@
+level,runs,throughput_rps,throughput_ci95,lat_mean_ms,lat_mean_ci95,lat_p50_ms,lat_p95_ms,lat_p99_ms,requests_started,ok,http_errors,timeouts,other_errors,error_rate,late_completions,littles_law_rps,pep_host_cpu_m,pep_host_cpu_pct,pep_host_mem_used_mb,pep_proc_cpu_m,pep_proc_rss_mb,pep_proc_rss_mb_max,router_host_cpu_m,router_host_cpu_pct,router_host_mem_used_mb,router_proc_cpu_m,router_proc_rss_mb,router_proc_rss_mb_max
+5,3,42.867,0.827,116.49,2.467,110.326,153.611,164.901,2572,2572,0,0,0,0.0,15,42.922,5544.674,27.723,24168.052,398.745,61.306,61.431,532.808,6.66,5195.326,6.15,82.418,82.418
+20,3,43.667,0.949,458.98,3.491,457.692,499.674,511.323,2620,2620,0,0,0,0.0,60,43.575,5344.911,26.725,24171.064,400.933,61.247,61.251,524.815,6.56,5193.969,5.525,82.418,82.418
