@@ -1,0 +1,20 @@
+{
+  "_comment": "PEP authorization rules (default deny). role = effective SONiC role of the session. data.path = '<yang-module>:<top-level node>' or '*'. ops = read/create/update/delete.",
+  "default": "deny",
+  "roles": {
+    "admin": {
+      "rpcs": ["get", "get-config", "get-schema", "edit-config", "lock", "unlock", "close-session"],
+      "edit_targets": ["running"],
+      "data": [
+        {"path": "openconfig-acl:acl", "ops": ["read", "create", "update", "delete"]},
+        {"path": "*", "ops": ["read"]}
+      ]
+    },
+    "operator": {
+      "rpcs": ["get", "get-config", "get-schema", "close-session"],
+      "data": [
+        {"path": "*", "ops": ["read"]}
+      ]
+    }
+  }
+}

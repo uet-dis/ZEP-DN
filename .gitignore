@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+
+# keys, certificates and generated PKI material - never commit
+*.key
+*.pem
+*.crt
+*.p12
+acl_policy/certificate/
+
+# runtime output
+acl_policy/audit_logs/
+tests/rev1/results/
+tests/rev1/algorithm/results/
